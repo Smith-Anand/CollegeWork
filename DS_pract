@@ -1,0 +1,32 @@
+/**
+ * Definition for singly-linked list.
+ * struct ListNode {
+ *     int val;
+ *     struct ListNode *next;
+ * };
+ */
+struct ListNode* reverseBetween(struct ListNode* head, int left, int right) {
+    int swap;
+    ListNode* start_backup = start;
+    int store_left_pos;
+    int store_right_pos;
+    
+    while(start_backup->next != null)
+    {
+        if(start_backup->next->data == left)
+            {
+              store_left_pos= start_backup->next;  
+            }
+}
+while(start-<backup->next != null)
+        start_backup = start_backup->next;
+        if(start_backup->next->data == right)
+        {
+            store_right_pos = start_backup->next;
+        }
+    }
+}
+    swap = store_left_pos;
+    store_left_pos = store_right_pos;
+    store_right_pos = swap;
+    
